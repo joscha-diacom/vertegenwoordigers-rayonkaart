@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Preview - Vertegenwoordigers Rayonkaart</title>
+  <link rel="stylesheet" href="wordpress-plugin/vertegenwoordigers-rayonkaart/assets/vertegenwoordigers-rayonkaart.css" />
+  <style>
+    body { font-family: Arial, sans-serif; background: #f1f5f9; margin: 2rem; }
+  </style>
+</head>
+<body>
+  <section class="vrk-wrapper" id="vrk-preview">
+    <header class="vrk-header">
+      <h2>Onze vertegenwoordigers per regio</h2>
+      <p>Klik op een regio op de kaart van Nederland om contactgegevens te bekijken.</p>
+    </header>
+
+    <div class="vrk-grid">
+      <figure class="vrk-map" aria-label="Kaart van Nederland met regioverdeling">
+        <svg viewBox="0 0 380 520" role="img" aria-labelledby="vrk-title vrk-desc">
+          <title id="vrk-title">Kaart Nederland per verkoopregio</title>
+          <desc id="vrk-desc">Interactieve regioverdeling met Noord, Oost, West en Zuid.</desc>
+
+          <path class="vrk-region" data-region="noord" d="M122 26 L198 18 L248 58 L266 112 L236 158 L172 150 L132 104 L112 58 Z" />
+          <path class="vrk-region" data-region="west" d="M72 152 L132 104 L172 150 L170 214 L136 260 L88 264 L56 216 Z" />
+          <path class="vrk-region" data-region="oost" d="M172 150 L236 158 L286 212 L270 284 L224 322 L170 214 Z" />
+          <path class="vrk-region" data-region="zuid" d="M88 264 L136 260 L170 214 L224 322 L184 436 L126 470 L96 430 L74 340 Z" />
+
+          <text x="165" y="92">Noord</text>
+          <text x="102" y="208">West</text>
+          <text x="222" y="246">Oost</text>
+          <text x="138" y="364">Zuid</text>
+        </svg>
+      </figure>
+
+      <aside class="vrk-panel" aria-live="polite">
+        <article class="vrk-card is-active" data-region-card="noord">
+          <h3>Noord-Nederland</h3>
+          <p><strong>Vertegenwoordiger:</strong> Anja de Vries</p>
+          <p><strong>Werkgebied:</strong> Groningen, Friesland, Drenthe</p>
+          <p><strong>E-mail:</strong> <a href="mailto:noord@voorbeeld.nl">noord@voorbeeld.nl</a></p>
+          <p><strong>Telefoon:</strong> <a href="tel:+31612345678">+31 6 12 34 56 78</a></p>
+        </article>
+
+        <article class="vrk-card" data-region-card="west">
+          <h3>West-Nederland</h3>
+          <p><strong>Vertegenwoordiger:</strong> Sophie Bakker</p>
+          <p><strong>Werkgebied:</strong> Noord-Holland, Zuid-Holland, Utrecht, Flevoland</p>
+          <p><strong>E-mail:</strong> <a href="mailto:west@voorbeeld.nl">west@voorbeeld.nl</a></p>
+          <p><strong>Telefoon:</strong> <a href="tel:+31678901234">+31 6 78 90 12 34</a></p>
+        </article>
+
+        <article class="vrk-card" data-region-card="oost">
+          <h3>Oost-Nederland</h3>
+          <p><strong>Vertegenwoordiger:</strong> Mark Jansen</p>
+          <p><strong>Werkgebied:</strong> Overijssel, Gelderland</p>
+          <p><strong>E-mail:</strong> <a href="mailto:oost@voorbeeld.nl">oost@voorbeeld.nl</a></p>
+          <p><strong>Telefoon:</strong> <a href="tel:+31622334455">+31 6 22 33 44 55</a></p>
+        </article>
+
+        <article class="vrk-card" data-region-card="zuid">
+          <h3>Zuid-Nederland</h3>
+          <p><strong>Vertegenwoordiger:</strong> Tom Vermeer</p>
+          <p><strong>Werkgebied:</strong> Zeeland, Noord-Brabant, Limburg</p>
+          <p><strong>E-mail:</strong> <a href="mailto:zuid@voorbeeld.nl">zuid@voorbeeld.nl</a></p>
+          <p><strong>Telefoon:</strong> <a href="tel:+31656789012">+31 6 56 78 90 12</a></p>
+        </article>
+      </aside>
+    </div>
+  </section>
+
+  <script src="wordpress-plugin/vertegenwoordigers-rayonkaart/assets/vertegenwoordigers-rayonkaart.js"></script>
+</body>
+</html>
