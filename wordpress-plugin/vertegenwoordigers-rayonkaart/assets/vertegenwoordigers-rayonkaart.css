@@ -1,0 +1,100 @@
+.vrk-wrapper {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 1.25rem;
+  border: 1px solid #e5e7eb;
+  border-radius: 14px;
+  background: #ffffff;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
+}
+
+.vrk-header h2 {
+  margin: 0 0 0.4rem;
+  font-size: clamp(1.4rem, 2.2vw, 2rem);
+}
+
+.vrk-header p {
+  margin: 0 0 1rem;
+  color: #475569;
+}
+
+.vrk-grid {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: 1.1fr 1fr;
+}
+
+.vrk-map {
+  margin: 0;
+  background: linear-gradient(180deg, #eff6ff, #f8fafc);
+  border-radius: 12px;
+  padding: 1rem;
+  border: 1px solid #dbeafe;
+}
+
+.vrk-map svg {
+  width: 100%;
+  height: auto;
+}
+
+.vrk-region {
+  fill: #bfdbfe;
+  stroke: #1d4ed8;
+  stroke-width: 2.2;
+  cursor: pointer;
+  transition: 160ms ease;
+}
+
+.vrk-region:hover,
+.vrk-region.is-active {
+  fill: #2563eb;
+  stroke: #1e3a8a;
+}
+
+.vrk-map text {
+  fill: #0f172a;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.vrk-panel {
+  display: grid;
+  gap: 0.8rem;
+}
+
+.vrk-card {
+  display: none;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 0.8rem 1rem;
+  background: #f8fafc;
+}
+
+.vrk-card.is-active {
+  display: block;
+}
+
+.vrk-card h3 {
+  margin-top: 0;
+  margin-bottom: 0.6rem;
+}
+
+.vrk-card p {
+  margin: 0.4rem 0;
+}
+
+.vrk-card a {
+  color: #1d4ed8;
+}
+
+.vrk-help {
+  margin-top: 1rem;
+  font-size: 0.95rem;
+  color: #64748b;
+}
+
+@media (max-width: 860px) {
+  .vrk-grid {
+    grid-template-columns: 1fr;
+  }
+}
